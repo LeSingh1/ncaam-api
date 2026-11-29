@@ -1,27 +1,48 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261128",
-  "count": 1,
+  "date": "20261129",
+  "count": 2,
   "games": [
     {
-      "id": "401920536",
-      "name": "Louisville Cardinals at Creighton Bluejays",
-      "shortName": "LOU VS CREI",
-      "date": "2026-11-29T03:30Z",
-      "state": "pre",
-      "status": "11/28 - 10:30 PM EST",
+      "id": "401911189",
+      "name": "Memphis Tigers at Dayton Flyers",
+      "shortName": "MEM VS DAY",
+      "date": "2026-11-29T18:00Z",
+      "state": "in",
+      "status": "0:11 - 2nd",
       "completed": false,
       "home": {
-        "id": "156",
-        "abbr": "CREI",
-        "name": "Creighton Bluejays",
+        "id": "2168",
+        "abbr": "DAY",
+        "name": "Dayton Flyers",
+        "score": "78"
+      },
+      "away": {
+        "id": "235",
+        "abbr": "MEM",
+        "name": "Memphis Tigers",
+        "score": "70"
+      }
+    },
+    {
+      "id": "401922232",
+      "name": "Queens University Royals at Houston Cougars",
+      "shortName": "QUC @ HOU",
+      "date": "2026-11-29T21:00Z",
+      "state": "pre",
+      "status": "11/29 - 4:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "248",
+        "abbr": "HOU",
+        "name": "Houston Cougars",
         "score": "0"
       },
       "away": {
-        "id": "97",
-        "abbr": "LOU",
-        "name": "Louisville Cardinals",
+        "id": "2511",
+        "abbr": "QUC",
+        "name": "Queens University Royals",
         "score": "0"
       }
     }

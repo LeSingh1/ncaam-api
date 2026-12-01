@@ -1,49 +1,30 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261129",
-  "count": 2,
+  "date": "20261130",
+  "count": 1,
   "games": [
     {
-      "id": "401911189",
-      "name": "Memphis Tigers at Dayton Flyers",
-      "shortName": "MEM VS DAY",
-      "date": "2026-11-29T18:00Z",
-      "state": "in",
-      "status": "0:11 - 2nd",
-      "completed": false,
+      "id": "401920687",
+      "name": "Rider Broncs at UConn Huskies",
+      "shortName": "RID @ CONN",
+      "date": "2026-11-30T23:30Z",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "home": {
-        "id": "2168",
-        "abbr": "DAY",
-        "name": "Dayton Flyers",
-        "score": "78"
+        "id": "41",
+        "abbr": "CONN",
+        "name": "UConn Huskies",
+        "score": "103",
+        "winner": true
       },
       "away": {
-        "id": "235",
-        "abbr": "MEM",
-        "name": "Memphis Tigers",
-        "score": "70"
-      }
-    },
-    {
-      "id": "401922232",
-      "name": "Queens University Royals at Houston Cougars",
-      "shortName": "QUC @ HOU",
-      "date": "2026-11-29T21:00Z",
-      "state": "pre",
-      "status": "11/29 - 4:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "248",
-        "abbr": "HOU",
-        "name": "Houston Cougars",
-        "score": "0"
-      },
-      "away": {
-        "id": "2511",
-        "abbr": "QUC",
-        "name": "Queens University Royals",
-        "score": "0"
+        "id": "2520",
+        "abbr": "RID",
+        "name": "Rider Broncs",
+        "score": "49",
+        "winner": false
       }
     }
   ]

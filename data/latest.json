@@ -1,153 +1,27 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261202",
-  "count": 7,
+  "date": "20261203",
+  "count": 1,
   "games": [
     {
-      "id": "401921877",
-      "name": "Minnesota Golden Gophers at Michigan State Spartans",
-      "shortName": "MINN @ MSU",
-      "date": "2026-12-02T23:30Z",
+      "id": "401916292",
+      "name": "Western Illinois Leathernecks at Indiana Hoosiers",
+      "shortName": "WIU @ IU",
+      "date": "2026-12-03T23:00Z",
       "state": "pre",
-      "status": "12/2 - 6:30 PM EST",
+      "status": "12/3 - 6:00 PM EST",
       "completed": false,
       "home": {
-        "id": "127",
-        "abbr": "MSU",
-        "name": "Michigan State Spartans",
+        "id": "84",
+        "abbr": "IU",
+        "name": "Indiana Hoosiers",
         "score": "0"
       },
       "away": {
-        "id": "135",
-        "abbr": "MINN",
-        "name": "Minnesota Golden Gophers",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401920430",
-      "name": "Kentucky Wildcats at Virginia Cavaliers",
-      "shortName": "UK @ UVA",
-      "date": "2026-12-03T00:15Z",
-      "state": "pre",
-      "status": "12/2 - 7:15 PM EST",
-      "completed": false,
-      "home": {
-        "id": "258",
-        "abbr": "UVA",
-        "name": "Virginia Cavaliers",
-        "score": "0"
-      },
-      "away": {
-        "id": "96",
-        "abbr": "UK",
-        "name": "Kentucky Wildcats",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401921647",
-      "name": "Vanderbilt Commodores at Notre Dame Fighting Irish",
-      "shortName": "VAN @ ND",
-      "date": "2026-12-03T00:15Z",
-      "state": "pre",
-      "status": "12/2 - 7:15 PM EST",
-      "completed": false,
-      "home": {
-        "id": "87",
-        "abbr": "ND",
-        "name": "Notre Dame Fighting Irish",
-        "score": "0"
-      },
-      "away": {
-        "id": "238",
-        "abbr": "VAN",
-        "name": "Vanderbilt Commodores",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401917921",
-      "name": "Central Arkansas Bears at Houston Cougars",
-      "shortName": "CARK @ HOU",
-      "date": "2026-12-03T01:00Z",
-      "state": "pre",
-      "status": "12/2 - 8:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "248",
-        "abbr": "HOU",
-        "name": "Houston Cougars",
-        "score": "0"
-      },
-      "away": {
-        "id": "2110",
-        "abbr": "CARK",
-        "name": "Central Arkansas Bears",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401921878",
-      "name": "Ohio State Buckeyes at Nebraska Cornhuskers",
-      "shortName": "OSU @ NEB",
-      "date": "2026-12-03T01:30Z",
-      "state": "pre",
-      "status": "12/2 - 8:30 PM EST",
-      "completed": false,
-      "home": {
-        "id": "158",
-        "abbr": "NEB",
-        "name": "Nebraska Cornhuskers",
-        "score": "0"
-      },
-      "away": {
-        "id": "194",
-        "abbr": "OSU",
-        "name": "Ohio State Buckeyes",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401906763",
-      "name": "Alabama Crimson Tide at Miami Hurricanes",
-      "shortName": "ALA @ MIA",
-      "date": "2026-12-03T02:15Z",
-      "state": "pre",
-      "status": "12/2 - 9:15 PM EST",
-      "completed": false,
-      "home": {
-        "id": "2390",
-        "abbr": "MIA",
-        "name": "Miami Hurricanes",
-        "score": "0"
-      },
-      "away": {
-        "id": "333",
-        "abbr": "ALA",
-        "name": "Alabama Crimson Tide",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401921879",
-      "name": "Washington Huskies at USC Trojans",
-      "shortName": "WASH @ USC",
-      "date": "2026-12-03T03:30Z",
-      "state": "pre",
-      "status": "12/2 - 10:30 PM EST",
-      "completed": false,
-      "home": {
-        "id": "30",
-        "abbr": "USC",
-        "name": "USC Trojans",
-        "score": "0"
-      },
-      "away": {
-        "id": "264",
-        "abbr": "WASH",
-        "name": "Washington Huskies",
+        "id": "2710",
+        "abbr": "WIU",
+        "name": "Western Illinois Leathernecks",
         "score": "0"
       }
     }

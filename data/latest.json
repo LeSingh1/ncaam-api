@@ -1,27 +1,48 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261203",
-  "count": 1,
+  "date": "20261204",
+  "count": 2,
   "games": [
     {
-      "id": "401916292",
-      "name": "Western Illinois Leathernecks at Indiana Hoosiers",
-      "shortName": "WIU @ IU",
-      "date": "2026-12-03T23:00Z",
+      "id": "401913532",
+      "name": "UConn Huskies at Illinois Fighting Illini",
+      "shortName": "CONN VS ILL",
+      "date": "2026-12-05T00:00Z",
       "state": "pre",
-      "status": "12/3 - 6:00 PM EST",
+      "status": "12/4 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "84",
-        "abbr": "IU",
-        "name": "Indiana Hoosiers",
+        "id": "356",
+        "abbr": "ILL",
+        "name": "Illinois Fighting Illini",
         "score": "0"
       },
       "away": {
-        "id": "2710",
-        "abbr": "WIU",
-        "name": "Western Illinois Leathernecks",
+        "id": "41",
+        "abbr": "CONN",
+        "name": "UConn Huskies",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401909569",
+      "name": "Harvard Crimson at Duke Blue Devils",
+      "shortName": "HARV @ DUKE",
+      "date": "2026-12-05T00:00Z",
+      "state": "pre",
+      "status": "12/4 - 7:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "150",
+        "abbr": "DUKE",
+        "name": "Duke Blue Devils",
+        "score": "0"
+      },
+      "away": {
+        "id": "108",
+        "abbr": "HARV",
+        "name": "Harvard Crimson",
         "score": "0"
       }
     }

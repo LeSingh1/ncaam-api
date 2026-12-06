@@ -1,243 +1,92 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261205",
-  "count": 11,
+  "date": "20261206",
+  "count": 4,
   "games": [
     {
-      "id": "401925758",
-      "name": "Drake Bulldogs at Michigan State Spartans",
-      "shortName": "DRKE @ MSU",
-      "date": "2026-12-05T19:30Z",
-      "state": "in",
-      "status": "Halftime",
-      "completed": false,
-      "home": {
-        "id": "127",
-        "abbr": "MSU",
-        "name": "Michigan State Spartans",
-        "score": "38"
-      },
-      "away": {
-        "id": "2181",
-        "abbr": "DRKE",
-        "name": "Drake Bulldogs",
-        "score": "34"
-      }
-    },
-    {
-      "id": "401921812",
-      "name": "Hofstra Pride at LSU Tigers",
-      "shortName": "HOF @ LSU",
-      "date": "2026-12-05T19:00Z",
-      "state": "in",
-      "status": "11:22 - 2nd",
-      "completed": false,
-      "home": {
-        "id": "99",
-        "abbr": "LSU",
-        "name": "LSU Tigers",
-        "score": "63"
-      },
-      "away": {
-        "id": "2275",
-        "abbr": "HOF",
-        "name": "Hofstra Pride",
-        "score": "44"
-      }
-    },
-    {
-      "id": "401909711",
-      "name": "Tarleton State Texans at Pittsburgh Panthers",
-      "shortName": "TAR @ PITT",
-      "date": "2026-12-05T20:00Z",
-      "state": "in",
-      "status": "8:27 - 1st",
-      "completed": false,
-      "home": {
-        "id": "221",
-        "abbr": "PITT",
-        "name": "Pittsburgh Panthers",
-        "score": "18"
-      },
-      "away": {
-        "id": "2627",
-        "abbr": "TAR",
-        "name": "Tarleton State Texans",
-        "score": "13"
-      }
-    },
-    {
-      "id": "401909745",
-      "name": "Arizona Wildcats at St. John's Red Storm",
-      "shortName": "ARIZ @ SJU",
-      "date": "2026-12-05T17:00Z",
+      "id": "401906776",
+      "name": "Vermont Catamounts at Florida Gators",
+      "shortName": "UVM @ FLA",
+      "date": "2026-12-06T17:00Z",
       "state": "post",
       "status": "Final",
       "completed": true,
       "home": {
-        "id": "2599",
-        "abbr": "SJU",
-        "name": "St. John's Red Storm",
-        "score": "64",
+        "id": "57",
+        "abbr": "FLA",
+        "name": "Florida Gators",
+        "score": "87",
         "winner": true
       },
       "away": {
-        "id": "12",
-        "abbr": "ARIZ",
-        "name": "Arizona Wildcats",
-        "score": "62",
+        "id": "261",
+        "abbr": "UVM",
+        "name": "Vermont Catamounts",
+        "score": "47",
         "winner": false
       }
     },
     {
-      "id": "401918951",
-      "name": "Louisville Cardinals at Michigan Wolverines",
-      "shortName": "LOU VS MICH",
-      "date": "2026-12-05T17:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "130",
-        "abbr": "MICH",
-        "name": "Michigan Wolverines",
-        "score": "91",
-        "winner": true
-      },
-      "away": {
-        "id": "97",
-        "abbr": "LOU",
-        "name": "Louisville Cardinals",
-        "score": "74",
-        "winner": false
-      }
-    },
-    {
-      "id": "401909497",
-      "name": "Nebraska Cornhuskers at Creighton Bluejays",
-      "shortName": "NEB @ CREI",
-      "date": "2026-12-05T18:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "156",
-        "abbr": "CREI",
-        "name": "Creighton Bluejays",
-        "score": "73",
-        "winner": false
-      },
-      "away": {
-        "id": "158",
-        "abbr": "NEB",
-        "name": "Nebraska Cornhuskers",
-        "score": "78",
-        "winner": true
-      }
-    },
-    {
-      "id": "401920738",
-      "name": "Northwestern Wildcats at BYU Cougars",
-      "shortName": "NU VS BYU",
-      "date": "2026-12-05T21:00Z",
+      "id": "401909791",
+      "name": "Kansas Jayhawks at Missouri Tigers",
+      "shortName": "KU VS MIZ",
+      "date": "2026-12-06T22:00Z",
       "state": "pre",
-      "status": "12/5 - 4:00 PM EST",
+      "status": "12/6 - 5:00 PM EST",
       "completed": false,
       "home": {
-        "id": "252",
-        "abbr": "BYU",
-        "name": "BYU Cougars",
+        "id": "142",
+        "abbr": "MIZ",
+        "name": "Missouri Tigers",
         "score": "0"
       },
       "away": {
-        "id": "77",
-        "abbr": "NU",
-        "name": "Northwestern Wildcats",
+        "id": "2305",
+        "abbr": "KU",
+        "name": "Kansas Jayhawks",
         "score": "0"
       }
     },
     {
-      "id": "401921880",
-      "name": "USC Trojans at Oregon Ducks",
-      "shortName": "USC @ ORE",
-      "date": "2026-12-05T21:00Z",
+      "id": "401906855",
+      "name": "NC State Wolfpack at Tennessee Volunteers",
+      "shortName": "NCSU VS TENN",
+      "date": "2026-12-07T00:00Z",
       "state": "pre",
-      "status": "12/5 - 4:00 PM EST",
+      "status": "12/6 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2483",
-        "abbr": "ORE",
-        "name": "Oregon Ducks",
+        "id": "2633",
+        "abbr": "TENN",
+        "name": "Tennessee Volunteers",
         "score": "0"
       },
       "away": {
-        "id": "30",
-        "abbr": "USC",
-        "name": "USC Trojans",
+        "id": "152",
+        "abbr": "NCSU",
+        "name": "NC State Wolfpack",
         "score": "0"
       }
     },
     {
-      "id": "401921724",
-      "name": "Stetson Hatters at Miami Hurricanes",
-      "shortName": "STET @ MIA",
-      "date": "2026-12-05T22:00Z",
+      "id": "401918059",
+      "name": "Vanderbilt Commodores at California Golden Bears",
+      "shortName": "VAN @ CAL",
+      "date": "2026-12-07T01:00Z",
       "state": "pre",
-      "status": "12/5 - 5:00 PM EST",
+      "status": "12/6 - 8:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2390",
-        "abbr": "MIA",
-        "name": "Miami Hurricanes",
+        "id": "25",
+        "abbr": "CAL",
+        "name": "California Golden Bears",
         "score": "0"
       },
       "away": {
-        "id": "56",
-        "abbr": "STET",
-        "name": "Stetson Hatters",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401925704",
-      "name": "Texas State Bobcats at Houston Cougars",
-      "shortName": "TXST @ HOU",
-      "date": "2026-12-05T22:30Z",
-      "state": "pre",
-      "status": "12/5 - 5:30 PM EST",
-      "completed": false,
-      "home": {
-        "id": "248",
-        "abbr": "HOU",
-        "name": "Houston Cougars",
-        "score": "0"
-      },
-      "away": {
-        "id": "326",
-        "abbr": "TXST",
-        "name": "Texas State Bobcats",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401926138",
-      "name": "Gonzaga Bulldogs at UCLA Bruins",
-      "shortName": "GONZ VS UCLA",
-      "date": "2026-12-06T04:30Z",
-      "state": "pre",
-      "status": "12/5 - 11:30 PM EST",
-      "completed": false,
-      "home": {
-        "id": "26",
-        "abbr": "UCLA",
-        "name": "UCLA Bruins",
-        "score": "0"
-      },
-      "away": {
-        "id": "2250",
-        "abbr": "GONZ",
-        "name": "Gonzaga Bulldogs",
+        "id": "238",
+        "abbr": "VAN",
+        "name": "Vanderbilt Commodores",
         "score": "0"
       }
     }

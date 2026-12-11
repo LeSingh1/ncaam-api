@@ -1,71 +1,27 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261209",
-  "count": 3,
+  "date": "20261211",
+  "count": 1,
   "games": [
     {
-      "id": "401921886",
-      "name": "Michigan State Spartans at Maryland Terrapins",
-      "shortName": "MSU @ MD",
-      "date": "2026-12-10T01:42Z",
-      "state": "in",
-      "status": "20:00 - 2nd",
-      "completed": false,
-      "home": {
-        "id": "120",
-        "abbr": "MD",
-        "name": "Maryland Terrapins",
-        "score": "29"
-      },
-      "away": {
-        "id": "127",
-        "abbr": "MSU",
-        "name": "Michigan State Spartans",
-        "score": "34"
-      }
-    },
-    {
-      "id": "401909712",
-      "name": "West Virginia Mountaineers at Pittsburgh Panthers",
-      "shortName": "WVU VS PITT",
-      "date": "2026-12-09T23:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "221",
-        "abbr": "PITT",
-        "name": "Pittsburgh Panthers",
-        "score": "59",
-        "winner": false
-      },
-      "away": {
-        "id": "277",
-        "abbr": "WVU",
-        "name": "West Virginia Mountaineers",
-        "score": "93",
-        "winner": true
-      }
-    },
-    {
-      "id": "401921743",
-      "name": "Utah State Aggies at BYU Cougars",
-      "shortName": "USU @ BYU",
-      "date": "2026-12-10T03:00Z",
+      "id": "401906856",
+      "name": "Tennessee Volunteers at Purdue Boilermakers",
+      "shortName": "TENN @ PUR",
+      "date": "2026-12-12T01:00Z",
       "state": "pre",
-      "status": "12/9 - 10:00 PM EST",
+      "status": "12/11 - 8:00 PM EST",
       "completed": false,
       "home": {
-        "id": "252",
-        "abbr": "BYU",
-        "name": "BYU Cougars",
+        "id": "2509",
+        "abbr": "PUR",
+        "name": "Purdue Boilermakers",
         "score": "0"
       },
       "away": {
-        "id": "328",
-        "abbr": "USU",
-        "name": "Utah State Aggies",
+        "id": "2633",
+        "abbr": "TENN",
+        "name": "Tennessee Volunteers",
         "score": "0"
       }
     }

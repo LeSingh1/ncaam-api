@@ -1,27 +1,300 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261211",
-  "count": 1,
+  "date": "20261212",
+  "count": 14,
   "games": [
     {
-      "id": "401906856",
-      "name": "Tennessee Volunteers at Purdue Boilermakers",
-      "shortName": "TENN @ PUR",
-      "date": "2026-12-12T01:00Z",
+      "id": "401920313",
+      "name": "Georgia Tech Yellow Jackets at Florida Gators",
+      "shortName": "GT VS FLA",
+      "date": "2026-12-12T17:00Z",
       "state": "pre",
-      "status": "12/11 - 8:00 PM EST",
+      "status": "12/12 - 12:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2509",
-        "abbr": "PUR",
-        "name": "Purdue Boilermakers",
+        "id": "57",
+        "abbr": "FLA",
+        "name": "Florida Gators",
         "score": "0"
       },
       "away": {
-        "id": "2633",
-        "abbr": "TENN",
-        "name": "Tennessee Volunteers",
+        "id": "59",
+        "abbr": "GT",
+        "name": "Georgia Tech Yellow Jackets",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401916293",
+      "name": "UCF Knights at Indiana Hoosiers",
+      "shortName": "UCF @ IU",
+      "date": "2026-12-12T17:00Z",
+      "state": "pre",
+      "status": "12/12 - 12:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "84",
+        "abbr": "IU",
+        "name": "Indiana Hoosiers",
+        "score": "0"
+      },
+      "away": {
+        "id": "2116",
+        "abbr": "UCF",
+        "name": "UCF Knights",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401921888",
+      "name": "Penn State Nittany Lions at Illinois Fighting Illini",
+      "shortName": "PSU @ ILL",
+      "date": "2026-12-12T19:00Z",
+      "state": "pre",
+      "status": "12/12 - 2:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "356",
+        "abbr": "ILL",
+        "name": "Illinois Fighting Illini",
+        "score": "0"
+      },
+      "away": {
+        "id": "213",
+        "abbr": "PSU",
+        "name": "Penn State Nittany Lions",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401924813",
+      "name": "Merrimack Warriors at Michigan State Spartans",
+      "shortName": "MRMK @ MSU",
+      "date": "2026-12-12T19:00Z",
+      "state": "pre",
+      "status": "12/12 - 2:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "127",
+        "abbr": "MSU",
+        "name": "Michigan State Spartans",
+        "score": "0"
+      },
+      "away": {
+        "id": "2771",
+        "abbr": "MRMK",
+        "name": "Merrimack Warriors",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401917908",
+      "name": "West Georgia Wolves at Vanderbilt Commodores",
+      "shortName": "WGA @ VAN",
+      "date": "2026-12-12T19:00Z",
+      "state": "pre",
+      "status": "12/12 - 2:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "238",
+        "abbr": "VAN",
+        "name": "Vanderbilt Commodores",
+        "score": "0"
+      },
+      "away": {
+        "id": "2698",
+        "abbr": "WGA",
+        "name": "West Georgia Wolves",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401917986",
+      "name": "UL Monroe Warhawks at Ole Miss Rebels",
+      "shortName": "ULM VS MISS",
+      "date": "2026-12-12T19:00Z",
+      "state": "pre",
+      "status": "12/12 - 2:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
+        "score": "0"
+      },
+      "away": {
+        "id": "2433",
+        "abbr": "ULM",
+        "name": "UL Monroe Warhawks",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401909746",
+      "name": "Tennessee Tech Golden Eagles at Arizona Wildcats",
+      "shortName": "TNTC @ ARIZ",
+      "date": "2026-12-12T19:30Z",
+      "state": "pre",
+      "status": "12/12 - 2:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "12",
+        "abbr": "ARIZ",
+        "name": "Arizona Wildcats",
+        "score": "0"
+      },
+      "away": {
+        "id": "2635",
+        "abbr": "TNTC",
+        "name": "Tennessee Tech Golden Eagles",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401906765",
+      "name": "St. John's Red Storm at Alabama Crimson Tide",
+      "shortName": "SJU VS ALA",
+      "date": "2026-12-12T20:30Z",
+      "state": "pre",
+      "status": "12/12 - 3:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "333",
+        "abbr": "ALA",
+        "name": "Alabama Crimson Tide",
+        "score": "0"
+      },
+      "away": {
+        "id": "2599",
+        "abbr": "SJU",
+        "name": "St. John's Red Storm",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401918952",
+      "name": "Louisville Cardinals at Kentucky Wildcats",
+      "shortName": "LOU @ UK",
+      "date": "2026-12-12T21:00Z",
+      "state": "pre",
+      "status": "12/12 - 4:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "96",
+        "abbr": "UK",
+        "name": "Kentucky Wildcats",
+        "score": "0"
+      },
+      "away": {
+        "id": "97",
+        "abbr": "LOU",
+        "name": "Louisville Cardinals",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401920162",
+      "name": "Cal State Fullerton Titans at BYU Cougars",
+      "shortName": "CSUF @ BYU",
+      "date": "2026-12-12T21:30Z",
+      "state": "pre",
+      "status": "12/12 - 4:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "252",
+        "abbr": "BYU",
+        "name": "BYU Cougars",
+        "score": "0"
+      },
+      "away": {
+        "id": "2239",
+        "abbr": "CSUF",
+        "name": "Cal State Fullerton Titans",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401906872",
+      "name": "Miami Hurricanes at Texas Longhorns",
+      "shortName": "MIA VS TEX",
+      "date": "2026-12-12T22:30Z",
+      "state": "pre",
+      "status": "12/12 - 5:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "251",
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
+        "score": "0"
+      },
+      "away": {
+        "id": "2390",
+        "abbr": "MIA",
+        "name": "Miami Hurricanes",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401921690",
+      "name": "Missouri Tigers at Nebraska Cornhuskers",
+      "shortName": "MIZ VS NEB",
+      "date": "2026-12-13T00:00Z",
+      "state": "pre",
+      "status": "12/12 - 7:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "158",
+        "abbr": "NEB",
+        "name": "Nebraska Cornhuskers",
+        "score": "0"
+      },
+      "away": {
+        "id": "142",
+        "abbr": "MIZ",
+        "name": "Missouri Tigers",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401909792",
+      "name": "Kansas Jayhawks at UConn Huskies",
+      "shortName": "KU @ CONN",
+      "date": "2026-12-13T01:00Z",
+      "state": "pre",
+      "status": "12/12 - 8:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "41",
+        "abbr": "CONN",
+        "name": "UConn Huskies",
+        "score": "0"
+      },
+      "away": {
+        "id": "2305",
+        "abbr": "KU",
+        "name": "Kansas Jayhawks",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401925714",
+      "name": "Winthrop Eagles at Utah State Aggies",
+      "shortName": "WIN @ USU",
+      "date": "2026-12-13T03:00Z",
+      "state": "pre",
+      "status": "12/12 - 10:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "328",
+        "abbr": "USU",
+        "name": "Utah State Aggies",
+        "score": "0"
+      },
+      "away": {
+        "id": "2737",
+        "abbr": "WIN",
+        "name": "Winthrop Eagles",
         "score": "0"
       }
     }

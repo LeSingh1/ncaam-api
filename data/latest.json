@@ -1,90 +1,69 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261216",
-  "count": 4,
+  "date": "20261217",
+  "count": 3,
   "games": [
     {
-      "id": "401921725",
-      "name": "Alcorn State Braves at Miami Hurricanes",
-      "shortName": "ALCN @ MIA",
-      "date": "2026-12-17T00:00Z",
+      "id": "401920927",
+      "name": "Mount St. Mary's Mountaineers at Nebraska Cornhuskers",
+      "shortName": "MSM @ NEB",
+      "date": "2026-12-18T00:00Z",
       "state": "pre",
-      "status": "12/16 - 7:00 PM EST",
+      "status": "12/17 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2390",
-        "abbr": "MIA",
-        "name": "Miami Hurricanes",
+        "id": "158",
+        "abbr": "NEB",
+        "name": "Nebraska Cornhuskers",
         "score": "0"
       },
       "away": {
-        "id": "2016",
-        "abbr": "ALCN",
-        "name": "Alcorn State Braves",
+        "id": "116",
+        "abbr": "MSM",
+        "name": "Mount St. Mary's Mountaineers",
         "score": "0"
       }
     },
     {
-      "id": "401921770",
-      "name": "Northern Arizona Lumberjacks at West Virginia Mountaineers",
-      "shortName": "NAU @ WVU",
-      "date": "2026-12-17T00:00Z",
+      "id": "401920813",
+      "name": "Holy Cross Crusaders at Texas A&M Aggies",
+      "shortName": "HC @ TA&M",
+      "date": "2026-12-18T00:00Z",
       "state": "pre",
-      "status": "12/16 - 7:00 PM EST",
+      "status": "12/17 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "277",
-        "abbr": "WVU",
-        "name": "West Virginia Mountaineers",
+        "id": "245",
+        "abbr": "TA&M",
+        "name": "Texas A&M Aggies",
         "score": "0"
       },
       "away": {
-        "id": "2464",
-        "abbr": "NAU",
-        "name": "Northern Arizona Lumberjacks",
+        "id": "107",
+        "abbr": "HC",
+        "name": "Holy Cross Crusaders",
         "score": "0"
       }
     },
     {
-      "id": "401906857",
-      "name": "Morehead State Eagles at Tennessee Volunteers",
-      "shortName": "MORE @ TENN",
-      "date": "2026-12-17T01:00Z",
+      "id": "401909691",
+      "name": "Grambling Tigers at Duke Blue Devils",
+      "shortName": "GRAM @ DUKE",
+      "date": "2026-12-18T01:00Z",
       "state": "pre",
-      "status": "12/16 - 8:00 PM EST",
+      "status": "12/17 - 8:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2633",
-        "abbr": "TENN",
-        "name": "Tennessee Volunteers",
+        "id": "150",
+        "abbr": "DUKE",
+        "name": "Duke Blue Devils",
         "score": "0"
       },
       "away": {
-        "id": "2413",
-        "abbr": "MORE",
-        "name": "Morehead State Eagles",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401906873",
-      "name": "Memphis Tigers at Texas Longhorns",
-      "shortName": "MEM @ TEX",
-      "date": "2026-12-17T02:00Z",
-      "state": "pre",
-      "status": "12/16 - 9:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "251",
-        "abbr": "TEX",
-        "name": "Texas Longhorns",
-        "score": "0"
-      },
-      "away": {
-        "id": "235",
-        "abbr": "MEM",
-        "name": "Memphis Tigers",
+        "id": "2755",
+        "abbr": "GRAM",
+        "name": "Grambling Tigers",
         "score": "0"
       }
     }

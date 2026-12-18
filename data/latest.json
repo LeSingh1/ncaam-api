@@ -1,69 +1,90 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261217",
-  "count": 3,
+  "date": "20261218",
+  "count": 4,
   "games": [
     {
-      "id": "401920927",
-      "name": "Mount St. Mary's Mountaineers at Nebraska Cornhuskers",
-      "shortName": "MSM @ NEB",
-      "date": "2026-12-18T00:00Z",
+      "id": "401921828",
+      "name": "Southern Indiana Screaming Eagles at Vanderbilt Commodores",
+      "shortName": "USI @ VAN",
+      "date": "2026-12-18T22:00Z",
       "state": "pre",
-      "status": "12/17 - 7:00 PM EST",
+      "status": "12/18 - 5:00 PM EST",
       "completed": false,
       "home": {
-        "id": "158",
-        "abbr": "NEB",
-        "name": "Nebraska Cornhuskers",
+        "id": "238",
+        "abbr": "VAN",
+        "name": "Vanderbilt Commodores",
         "score": "0"
       },
       "away": {
-        "id": "116",
-        "abbr": "MSM",
-        "name": "Mount St. Mary's Mountaineers",
+        "id": "88",
+        "abbr": "USI",
+        "name": "Southern Indiana Screaming Eagles",
         "score": "0"
       }
     },
     {
-      "id": "401920813",
-      "name": "Holy Cross Crusaders at Texas A&M Aggies",
-      "shortName": "HC @ TA&M",
-      "date": "2026-12-18T00:00Z",
+      "id": "401916294",
+      "name": "Missouri Tigers at Indiana Hoosiers",
+      "shortName": "MIZ @ IU",
+      "date": "2026-12-18T22:30Z",
       "state": "pre",
-      "status": "12/17 - 7:00 PM EST",
+      "status": "12/18 - 5:30 PM EST",
       "completed": false,
       "home": {
-        "id": "245",
-        "abbr": "TA&M",
-        "name": "Texas A&M Aggies",
+        "id": "84",
+        "abbr": "IU",
+        "name": "Indiana Hoosiers",
         "score": "0"
       },
       "away": {
-        "id": "107",
-        "abbr": "HC",
-        "name": "Holy Cross Crusaders",
+        "id": "142",
+        "abbr": "MIZ",
+        "name": "Missouri Tigers",
         "score": "0"
       }
     },
     {
-      "id": "401909691",
-      "name": "Grambling Tigers at Duke Blue Devils",
-      "shortName": "GRAM @ DUKE",
-      "date": "2026-12-18T01:00Z",
+      "id": "401911353",
+      "name": "Grand Canyon Lopes at Florida Gators",
+      "shortName": "GCU VS FLA",
+      "date": "2026-12-18T23:00Z",
       "state": "pre",
-      "status": "12/17 - 8:00 PM EST",
+      "status": "12/18 - 6:00 PM EST",
       "completed": false,
       "home": {
-        "id": "150",
-        "abbr": "DUKE",
-        "name": "Duke Blue Devils",
+        "id": "57",
+        "abbr": "FLA",
+        "name": "Florida Gators",
         "score": "0"
       },
       "away": {
-        "id": "2755",
-        "abbr": "GRAM",
-        "name": "Grambling Tigers",
+        "id": "2253",
+        "abbr": "GCU",
+        "name": "Grand Canyon Lopes",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401920419",
+      "name": "High Point Panthers at LSU Tigers",
+      "shortName": "HPU @ LSU",
+      "date": "2026-12-19T01:00Z",
+      "state": "pre",
+      "status": "12/18 - 8:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
+        "score": "0"
+      },
+      "away": {
+        "id": "2272",
+        "abbr": "HPU",
+        "name": "High Point Panthers",
         "score": "0"
       }
     }

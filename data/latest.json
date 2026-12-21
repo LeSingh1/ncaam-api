@@ -1,111 +1,197 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261220",
-  "count": 5,
+  "date": "20261221",
+  "count": 9,
   "games": [
     {
-      "id": "401909703",
-      "name": "Houston Cougars at Florida State Seminoles",
-      "shortName": "HOU VS FSU",
-      "date": "2026-12-20T18:00Z",
-      "state": "pre",
-      "status": "12/20 - 1:00 PM EST",
+      "id": "401920814",
+      "name": "North Florida Ospreys at Texas A&M Aggies",
+      "shortName": "UNF @ TA&M",
+      "date": "2026-12-21T19:00Z",
+      "state": "in",
+      "status": "1:23 - 2nd",
       "completed": false,
       "home": {
-        "id": "52",
-        "abbr": "FSU",
-        "name": "Florida State Seminoles",
+        "id": "245",
+        "abbr": "TA&M",
+        "name": "Texas A&M Aggies",
+        "score": "90"
+      },
+      "away": {
+        "id": "2454",
+        "abbr": "UNF",
+        "name": "North Florida Ospreys",
+        "score": "68"
+      }
+    },
+    {
+      "id": "401921726",
+      "name": "South Carolina Upstate Spartans at Miami Hurricanes",
+      "shortName": "UPST @ MIA",
+      "date": "2026-12-21T18:00Z",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
+      "home": {
+        "id": "2390",
+        "abbr": "MIA",
+        "name": "Miami Hurricanes",
+        "score": "97",
+        "winner": true
+      },
+      "away": {
+        "id": "2908",
+        "abbr": "UPST",
+        "name": "South Carolina Upstate Spartans",
+        "score": "69",
+        "winner": false
+      }
+    },
+    {
+      "id": "401921829",
+      "name": "Milwaukee Panthers at Vanderbilt Commodores",
+      "shortName": "MILW @ VAN",
+      "date": "2026-12-21T22:00Z",
+      "state": "pre",
+      "status": "12/21 - 5:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "238",
+        "abbr": "VAN",
+        "name": "Vanderbilt Commodores",
         "score": "0"
       },
       "away": {
-        "id": "248",
-        "abbr": "HOU",
-        "name": "Houston Cougars",
+        "id": "270",
+        "abbr": "MILW",
+        "name": "Milwaukee Panthers",
         "score": "0"
       }
     },
     {
-      "id": "401920433",
-      "name": "UConn Huskies at Virginia Cavaliers",
-      "shortName": "CONN VS UVA",
-      "date": "2026-12-20T20:00Z",
+      "id": "401911216",
+      "name": "Utah State Aggies at George Washington Revolutionaries",
+      "shortName": "USU VS GW",
+      "date": "2026-12-21T23:30Z",
       "state": "pre",
-      "status": "12/20 - 3:00 PM EST",
+      "status": "12/21 - 6:30 PM EST",
       "completed": false,
       "home": {
-        "id": "258",
-        "abbr": "UVA",
-        "name": "Virginia Cavaliers",
+        "id": "45",
+        "abbr": "GW",
+        "name": "George Washington Revolutionaries",
         "score": "0"
       },
       "away": {
-        "id": "41",
-        "abbr": "CONN",
-        "name": "UConn Huskies",
+        "id": "328",
+        "abbr": "USU",
+        "name": "Utah State Aggies",
         "score": "0"
       }
     },
     {
-      "id": "401919766",
-      "name": "Fairleigh Dickinson Knights at Nebraska Cornhuskers",
-      "shortName": "FDU @ NEB",
-      "date": "2026-12-20T21:00Z",
+      "id": "401909692",
+      "name": "Texas Tech Red Raiders at Duke Blue Devils",
+      "shortName": "TTU VS DUKE",
+      "date": "2026-12-22T00:00Z",
       "state": "pre",
-      "status": "12/20 - 4:00 PM EST",
+      "status": "12/21 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "158",
-        "abbr": "NEB",
-        "name": "Nebraska Cornhuskers",
+        "id": "150",
+        "abbr": "DUKE",
+        "name": "Duke Blue Devils",
         "score": "0"
       },
       "away": {
-        "id": "161",
-        "abbr": "FDU",
-        "name": "Fairleigh Dickinson Knights",
+        "id": "2641",
+        "abbr": "TTU",
+        "name": "Texas Tech Red Raiders",
         "score": "0"
       }
     },
     {
-      "id": "401906858",
-      "name": "Marist Red Foxes at Tennessee Volunteers",
-      "shortName": "MRST @ TENN",
-      "date": "2026-12-20T21:00Z",
+      "id": "401906777",
+      "name": "Florida A&M Rattlers at Florida Gators",
+      "shortName": "FAMU @ FLA",
+      "date": "2026-12-22T00:00Z",
       "state": "pre",
-      "status": "12/20 - 4:00 PM EST",
+      "status": "12/21 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2633",
-        "abbr": "TENN",
-        "name": "Tennessee Volunteers",
+        "id": "57",
+        "abbr": "FLA",
+        "name": "Florida Gators",
         "score": "0"
       },
       "away": {
-        "id": "2368",
-        "abbr": "MRST",
-        "name": "Marist Red Foxes",
+        "id": "50",
+        "abbr": "FAMU",
+        "name": "Florida A&M Rattlers",
         "score": "0"
       }
     },
     {
-      "id": "401913533",
-      "name": "Illinois Fighting Illini at Missouri Tigers",
-      "shortName": "ILL VS MIZ",
-      "date": "2026-12-21T00:30Z",
+      "id": "401921771",
+      "name": "South Carolina State Bulldogs at West Virginia Mountaineers",
+      "shortName": "SCST @ WVU",
+      "date": "2026-12-22T00:00Z",
       "state": "pre",
-      "status": "12/20 - 7:30 PM EST",
+      "status": "12/21 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "142",
-        "abbr": "MIZ",
-        "name": "Missouri Tigers",
+        "id": "277",
+        "abbr": "WVU",
+        "name": "West Virginia Mountaineers",
         "score": "0"
       },
       "away": {
-        "id": "356",
-        "abbr": "ILL",
-        "name": "Illinois Fighting Illini",
+        "id": "2569",
+        "abbr": "SCST",
+        "name": "South Carolina State Bulldogs",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401906874",
+      "name": "Prairie View A&M Panthers at Texas Longhorns",
+      "shortName": "PV @ TEX",
+      "date": "2026-12-22T01:00Z",
+      "state": "pre",
+      "status": "12/21 - 8:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "251",
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
+        "score": "0"
+      },
+      "away": {
+        "id": "2504",
+        "abbr": "PV",
+        "name": "Prairie View A&M Panthers",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401909748",
+      "name": "Northern Illinois Huskies at Arizona Wildcats",
+      "shortName": "NIU @ ARIZ",
+      "date": "2026-12-22T02:00Z",
+      "state": "pre",
+      "status": "12/21 - 9:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "12",
+        "abbr": "ARIZ",
+        "name": "Arizona Wildcats",
+        "score": "0"
+      },
+      "away": {
+        "id": "2459",
+        "abbr": "NIU",
+        "name": "Northern Illinois Huskies",
         "score": "0"
       }
     }

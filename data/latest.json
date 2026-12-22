@@ -1,197 +1,174 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261221",
-  "count": 9,
+  "date": "20261222",
+  "count": 8,
   "games": [
     {
-      "id": "401920814",
-      "name": "North Florida Ospreys at Texas A&M Aggies",
-      "shortName": "UNF @ TA&M",
-      "date": "2026-12-21T19:00Z",
+      "id": "401921807",
+      "name": "Sacred Heart Pioneers at Kentucky Wildcats",
+      "shortName": "SHU @ UK",
+      "date": "2026-12-22T18:00Z",
       "state": "in",
-      "status": "1:23 - 2nd",
+      "status": "18:13 - 2nd",
       "completed": false,
       "home": {
-        "id": "245",
-        "abbr": "TA&M",
-        "name": "Texas A&M Aggies",
-        "score": "90"
+        "id": "96",
+        "abbr": "UK",
+        "name": "Kentucky Wildcats",
+        "score": "44"
       },
       "away": {
-        "id": "2454",
-        "abbr": "UNF",
-        "name": "North Florida Ospreys",
-        "score": "68"
+        "id": "2529",
+        "abbr": "SHU",
+        "name": "Sacred Heart Pioneers",
+        "score": "43"
       }
     },
     {
-      "id": "401921726",
-      "name": "South Carolina Upstate Spartans at Miami Hurricanes",
-      "shortName": "UPST @ MIA",
-      "date": "2026-12-21T18:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "2390",
-        "abbr": "MIA",
-        "name": "Miami Hurricanes",
-        "score": "97",
-        "winner": true
-      },
-      "away": {
-        "id": "2908",
-        "abbr": "UPST",
-        "name": "South Carolina Upstate Spartans",
-        "score": "69",
-        "winner": false
-      }
-    },
-    {
-      "id": "401921829",
-      "name": "Milwaukee Panthers at Vanderbilt Commodores",
-      "shortName": "MILW @ VAN",
-      "date": "2026-12-21T22:00Z",
+      "id": "401926139",
+      "name": "UC Riverside Highlanders at UCLA Bruins",
+      "shortName": "UCR @ UCLA",
+      "date": "2026-12-22T21:00Z",
       "state": "pre",
-      "status": "12/21 - 5:00 PM EST",
+      "status": "12/22 - 4:00 PM EST",
       "completed": false,
       "home": {
-        "id": "238",
-        "abbr": "VAN",
-        "name": "Vanderbilt Commodores",
+        "id": "26",
+        "abbr": "UCLA",
+        "name": "UCLA Bruins",
         "score": "0"
       },
       "away": {
-        "id": "270",
-        "abbr": "MILW",
-        "name": "Milwaukee Panthers",
+        "id": "27",
+        "abbr": "UCR",
+        "name": "UC Riverside Highlanders",
         "score": "0"
       }
     },
     {
-      "id": "401911216",
-      "name": "Utah State Aggies at George Washington Revolutionaries",
-      "shortName": "USU VS GW",
-      "date": "2026-12-21T23:30Z",
+      "id": "401929376",
+      "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
+      "shortName": "USM VS MISS",
+      "date": "2026-12-22T21:00Z",
       "state": "pre",
-      "status": "12/21 - 6:30 PM EST",
+      "status": "12/22 - 4:00 PM EST",
       "completed": false,
       "home": {
-        "id": "45",
-        "abbr": "GW",
-        "name": "George Washington Revolutionaries",
+        "id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
         "score": "0"
       },
       "away": {
-        "id": "328",
-        "abbr": "USU",
-        "name": "Utah State Aggies",
+        "id": "2572",
+        "abbr": "USM",
+        "name": "Southern Miss Golden Eagles",
         "score": "0"
       }
     },
     {
-      "id": "401909692",
-      "name": "Texas Tech Red Raiders at Duke Blue Devils",
-      "shortName": "TTU VS DUKE",
-      "date": "2026-12-22T00:00Z",
+      "id": "401921813",
+      "name": "Louisiana Ragin' Cajuns at LSU Tigers",
+      "shortName": "UL @ LSU",
+      "date": "2026-12-22T23:00Z",
       "state": "pre",
-      "status": "12/21 - 7:00 PM EST",
+      "status": "12/22 - 6:00 PM EST",
       "completed": false,
       "home": {
-        "id": "150",
-        "abbr": "DUKE",
-        "name": "Duke Blue Devils",
+        "id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
         "score": "0"
       },
       "away": {
-        "id": "2641",
-        "abbr": "TTU",
-        "name": "Texas Tech Red Raiders",
+        "id": "309",
+        "abbr": "UL",
+        "name": "Louisiana Ragin' Cajuns",
         "score": "0"
       }
     },
     {
-      "id": "401906777",
-      "name": "Florida A&M Rattlers at Florida Gators",
-      "shortName": "FAMU @ FLA",
-      "date": "2026-12-22T00:00Z",
+      "id": "401925759",
+      "name": "Oakland Golden Grizzlies at Michigan State Spartans",
+      "shortName": "OAK @ MSU",
+      "date": "2026-12-22T23:00Z",
       "state": "pre",
-      "status": "12/21 - 7:00 PM EST",
+      "status": "12/22 - 6:00 PM EST",
       "completed": false,
       "home": {
-        "id": "57",
-        "abbr": "FLA",
-        "name": "Florida Gators",
+        "id": "127",
+        "abbr": "MSU",
+        "name": "Michigan State Spartans",
         "score": "0"
       },
       "away": {
-        "id": "50",
-        "abbr": "FAMU",
-        "name": "Florida A&M Rattlers",
+        "id": "2473",
+        "abbr": "OAK",
+        "name": "Oakland Golden Grizzlies",
         "score": "0"
       }
     },
     {
-      "id": "401921771",
-      "name": "South Carolina State Bulldogs at West Virginia Mountaineers",
-      "shortName": "SCST @ WVU",
-      "date": "2026-12-22T00:00Z",
+      "id": "401909794",
+      "name": "Indiana State Sycamores at Kansas Jayhawks",
+      "shortName": "INST @ KU",
+      "date": "2026-12-22T23:00Z",
       "state": "pre",
-      "status": "12/21 - 7:00 PM EST",
+      "status": "12/22 - 6:00 PM EST",
       "completed": false,
       "home": {
-        "id": "277",
-        "abbr": "WVU",
-        "name": "West Virginia Mountaineers",
+        "id": "2305",
+        "abbr": "KU",
+        "name": "Kansas Jayhawks",
         "score": "0"
       },
       "away": {
-        "id": "2569",
-        "abbr": "SCST",
-        "name": "South Carolina State Bulldogs",
+        "id": "282",
+        "abbr": "INST",
+        "name": "Indiana State Sycamores",
         "score": "0"
       }
     },
     {
-      "id": "401906874",
-      "name": "Prairie View A&M Panthers at Texas Longhorns",
-      "shortName": "PV @ TEX",
-      "date": "2026-12-22T01:00Z",
+      "id": "401916295",
+      "name": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+      "shortName": "FDU @ IU",
+      "date": "2026-12-23T00:00Z",
       "state": "pre",
-      "status": "12/21 - 8:00 PM EST",
+      "status": "12/22 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "251",
-        "abbr": "TEX",
-        "name": "Texas Longhorns",
+        "id": "84",
+        "abbr": "IU",
+        "name": "Indiana Hoosiers",
         "score": "0"
       },
       "away": {
-        "id": "2504",
-        "abbr": "PV",
-        "name": "Prairie View A&M Panthers",
+        "id": "161",
+        "abbr": "FDU",
+        "name": "Fairleigh Dickinson Knights",
         "score": "0"
       }
     },
     {
-      "id": "401909748",
-      "name": "Northern Illinois Huskies at Arizona Wildcats",
-      "shortName": "NIU @ ARIZ",
-      "date": "2026-12-22T02:00Z",
+      "id": "401926775",
+      "name": "Western Michigan Broncos at USC Trojans",
+      "shortName": "WMU @ USC",
+      "date": "2026-12-23T03:00Z",
       "state": "pre",
-      "status": "12/21 - 9:00 PM EST",
+      "status": "12/22 - 10:00 PM EST",
       "completed": false,
       "home": {
-        "id": "12",
-        "abbr": "ARIZ",
-        "name": "Arizona Wildcats",
+        "id": "30",
+        "abbr": "USC",
+        "name": "USC Trojans",
         "score": "0"
       },
       "away": {
-        "id": "2459",
-        "abbr": "NIU",
-        "name": "Northern Illinois Huskies",
+        "id": "2711",
+        "abbr": "WMU",
+        "name": "Western Michigan Broncos",
         "score": "0"
       }
     }

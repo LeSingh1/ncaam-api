@@ -1,174 +1,48 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261222",
-  "count": 8,
+  "date": "20261223",
+  "count": 2,
   "games": [
     {
-      "id": "401921807",
-      "name": "Sacred Heart Pioneers at Kentucky Wildcats",
-      "shortName": "SHU @ UK",
-      "date": "2026-12-22T18:00Z",
-      "state": "in",
-      "status": "18:13 - 2nd",
-      "completed": false,
-      "home": {
-        "id": "96",
-        "abbr": "UK",
-        "name": "Kentucky Wildcats",
-        "score": "44"
-      },
-      "away": {
-        "id": "2529",
-        "abbr": "SHU",
-        "name": "Sacred Heart Pioneers",
-        "score": "43"
-      }
-    },
-    {
-      "id": "401926139",
-      "name": "UC Riverside Highlanders at UCLA Bruins",
-      "shortName": "UCR @ UCLA",
-      "date": "2026-12-22T21:00Z",
+      "id": "401920578",
+      "name": "Georgetown Hoyas at UConn Huskies",
+      "shortName": "GTWN @ CONN",
+      "date": "2026-12-23T20:00Z",
       "state": "pre",
-      "status": "12/22 - 4:00 PM EST",
+      "status": "12/23 - 3:00 PM EST",
       "completed": false,
       "home": {
-        "id": "26",
-        "abbr": "UCLA",
-        "name": "UCLA Bruins",
+        "id": "41",
+        "abbr": "CONN",
+        "name": "UConn Huskies",
         "score": "0"
       },
       "away": {
-        "id": "27",
-        "abbr": "UCR",
-        "name": "UC Riverside Highlanders",
+        "id": "46",
+        "abbr": "GTWN",
+        "name": "Georgetown Hoyas",
         "score": "0"
       }
     },
     {
-      "id": "401929376",
-      "name": "Southern Miss Golden Eagles at Ole Miss Rebels",
-      "shortName": "USM VS MISS",
-      "date": "2026-12-22T21:00Z",
+      "id": "401920577",
+      "name": "St. John's Red Storm at Seton Hall Pirates",
+      "shortName": "SJU @ HALL",
+      "date": "2026-12-24T01:00Z",
       "state": "pre",
-      "status": "12/22 - 4:00 PM EST",
+      "status": "12/23 - 8:00 PM EST",
       "completed": false,
       "home": {
-        "id": "145",
-        "abbr": "MISS",
-        "name": "Ole Miss Rebels",
+        "id": "2550",
+        "abbr": "HALL",
+        "name": "Seton Hall Pirates",
         "score": "0"
       },
       "away": {
-        "id": "2572",
-        "abbr": "USM",
-        "name": "Southern Miss Golden Eagles",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401921813",
-      "name": "Louisiana Ragin' Cajuns at LSU Tigers",
-      "shortName": "UL @ LSU",
-      "date": "2026-12-22T23:00Z",
-      "state": "pre",
-      "status": "12/22 - 6:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "99",
-        "abbr": "LSU",
-        "name": "LSU Tigers",
-        "score": "0"
-      },
-      "away": {
-        "id": "309",
-        "abbr": "UL",
-        "name": "Louisiana Ragin' Cajuns",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401925759",
-      "name": "Oakland Golden Grizzlies at Michigan State Spartans",
-      "shortName": "OAK @ MSU",
-      "date": "2026-12-22T23:00Z",
-      "state": "pre",
-      "status": "12/22 - 6:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "127",
-        "abbr": "MSU",
-        "name": "Michigan State Spartans",
-        "score": "0"
-      },
-      "away": {
-        "id": "2473",
-        "abbr": "OAK",
-        "name": "Oakland Golden Grizzlies",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401909794",
-      "name": "Indiana State Sycamores at Kansas Jayhawks",
-      "shortName": "INST @ KU",
-      "date": "2026-12-22T23:00Z",
-      "state": "pre",
-      "status": "12/22 - 6:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "2305",
-        "abbr": "KU",
-        "name": "Kansas Jayhawks",
-        "score": "0"
-      },
-      "away": {
-        "id": "282",
-        "abbr": "INST",
-        "name": "Indiana State Sycamores",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401916295",
-      "name": "Fairleigh Dickinson Knights at Indiana Hoosiers",
-      "shortName": "FDU @ IU",
-      "date": "2026-12-23T00:00Z",
-      "state": "pre",
-      "status": "12/22 - 7:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "84",
-        "abbr": "IU",
-        "name": "Indiana Hoosiers",
-        "score": "0"
-      },
-      "away": {
-        "id": "161",
-        "abbr": "FDU",
-        "name": "Fairleigh Dickinson Knights",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401926775",
-      "name": "Western Michigan Broncos at USC Trojans",
-      "shortName": "WMU @ USC",
-      "date": "2026-12-23T03:00Z",
-      "state": "pre",
-      "status": "12/22 - 10:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "30",
-        "abbr": "USC",
-        "name": "USC Trojans",
-        "score": "0"
-      },
-      "away": {
-        "id": "2711",
-        "abbr": "WMU",
-        "name": "Western Michigan Broncos",
+        "id": "2599",
+        "abbr": "SJU",
+        "name": "St. John's Red Storm",
         "score": "0"
       }
     }

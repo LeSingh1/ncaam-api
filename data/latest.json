@@ -1,90 +1,111 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261227",
-  "count": 4,
+  "date": "20261228",
+  "count": 5,
   "games": [
     {
-      "id": "401925784",
-      "name": "Cleary University Cougars at Duquesne Dukes",
-      "shortName": "CLRY @ DUQ",
-      "date": "2026-12-27T19:00Z",
+      "id": "401921041",
+      "name": "Jackson State Tigers at Ole Miss Rebels",
+      "shortName": "JKST @ MISS",
+      "date": "2026-12-29T00:00Z",
       "state": "pre",
-      "status": "12/27 - 2:00 PM EST",
+      "status": "12/28 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2184",
-        "abbr": "DUQ",
-        "name": "Duquesne Dukes",
+        "id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
         "score": "0"
       },
       "away": {
-        "id": "128438",
-        "abbr": "CLRY",
-        "name": "Cleary University Cougars",
+        "id": "2296",
+        "abbr": "JKST",
+        "name": "Jackson State Tigers",
         "score": "0"
       }
     },
     {
-      "id": "401911260",
-      "name": "Missouri Baptist Spartans at Saint Louis Billikens",
-      "shortName": "MOBU @ SLU",
-      "date": "2026-12-27T20:00Z",
+      "id": "401911400",
+      "name": "Gardner-Webb Runnin' Bulldogs at Kentucky Wildcats",
+      "shortName": "GWEB @ UK",
+      "date": "2026-12-29T00:00Z",
       "state": "pre",
-      "status": "12/27 - 3:00 PM EST",
+      "status": "12/28 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "139",
-        "abbr": "SLU",
-        "name": "Saint Louis Billikens",
+        "id": "96",
+        "abbr": "UK",
+        "name": "Kentucky Wildcats",
         "score": "0"
       },
       "away": {
-        "id": "2880",
-        "abbr": "MOBU",
-        "name": "Missouri Baptist Spartans",
+        "id": "2241",
+        "abbr": "GWEB",
+        "name": "Gardner-Webb Runnin' Bulldogs",
         "score": "0"
       }
     },
     {
-      "id": "401928799",
-      "name": "Our Lady of the Lake Saints at Sam Houston Bearkats",
-      "shortName": "OLLU @ SHSU",
-      "date": "2026-12-27T20:30Z",
+      "id": "401921138",
+      "name": "Mississippi Valley State Delta Devils at Texas Tech Red Raiders",
+      "shortName": "MVSU @ TTU",
+      "date": "2026-12-29T00:30Z",
       "state": "pre",
-      "status": "12/27 - 3:30 PM EST",
+      "status": "12/28 - 7:30 PM EST",
       "completed": false,
       "home": {
-        "id": "2534",
-        "abbr": "SHSU",
-        "name": "Sam Houston Bearkats",
+        "id": "2641",
+        "abbr": "TTU",
+        "name": "Texas Tech Red Raiders",
         "score": "0"
       },
       "away": {
-        "id": "3158",
-        "abbr": "OLLU",
-        "name": "Our Lady of the Lake Saints",
+        "id": "2400",
+        "abbr": "MVSU",
+        "name": "Mississippi Valley State Delta Devils",
         "score": "0"
       }
     },
     {
-      "id": "401920083",
-      "name": "McDaniel Green Terror at George Mason Patriots",
-      "shortName": "MCD @ GMU",
-      "date": "2026-12-27T21:00Z",
+      "id": "401921814",
+      "name": "Washington State Cougars at LSU Tigers",
+      "shortName": "WSU @ LSU",
+      "date": "2026-12-29T01:00Z",
       "state": "pre",
-      "status": "12/27 - 4:00 PM EST",
+      "status": "12/28 - 8:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2244",
-        "abbr": "GMU",
-        "name": "George Mason Patriots",
+        "id": "99",
+        "abbr": "LSU",
+        "name": "LSU Tigers",
         "score": "0"
       },
       "away": {
-        "id": "14632",
-        "abbr": "MCD",
-        "name": "McDaniel Green Terror",
+        "id": "265",
+        "abbr": "WSU",
+        "name": "Washington State Cougars",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401909749",
+      "name": "Incarnate Word Cardinals at Arizona Wildcats",
+      "shortName": "UIW @ ARIZ",
+      "date": "2026-12-29T02:00Z",
+      "state": "pre",
+      "status": "12/28 - 9:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "12",
+        "abbr": "ARIZ",
+        "name": "Arizona Wildcats",
+        "score": "0"
+      },
+      "away": {
+        "id": "2916",
+        "abbr": "UIW",
+        "name": "Incarnate Word Cardinals",
         "score": "0"
       }
     }

@@ -1,90 +1,27 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261230",
-  "count": 4,
+  "date": "20261231",
+  "count": 1,
   "games": [
     {
-      "id": "401926066",
-      "name": "New Haven Chargers at Nebraska Cornhuskers",
-      "shortName": "NHVN @ NEB",
-      "date": "2026-12-30T19:00Z",
-      "state": "in",
-      "status": "5:06 - 1st",
-      "completed": false,
-      "home": {
-        "id": "158",
-        "abbr": "NEB",
-        "name": "Nebraska Cornhuskers",
-        "score": "42"
-      },
-      "away": {
-        "id": "2441",
-        "abbr": "NHVN",
-        "name": "New Haven Chargers",
-        "score": "19"
-      }
-    },
-    {
-      "id": "401920581",
-      "name": "St. John's Red Storm at Providence Friars",
-      "shortName": "SJU @ PROV",
-      "date": "2026-12-30T23:00Z",
+      "id": "401920583",
+      "name": "UConn Huskies at Butler Bulldogs",
+      "shortName": "CONN @ BTLR",
+      "date": "2027-01-01T00:00Z",
       "state": "pre",
-      "status": "12/30 - 6:00 PM EST",
+      "status": "12/31 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2507",
-        "abbr": "PROV",
-        "name": "Providence Friars",
+        "id": "2086",
+        "abbr": "BTLR",
+        "name": "Butler Bulldogs",
         "score": "0"
       },
       "away": {
-        "id": "2599",
-        "abbr": "SJU",
-        "name": "St. John's Red Storm",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401921892",
-      "name": "USC Trojans at Purdue Boilermakers",
-      "shortName": "USC @ PUR",
-      "date": "2026-12-30T23:00Z",
-      "state": "pre",
-      "status": "12/30 - 6:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "2509",
-        "abbr": "PUR",
-        "name": "Purdue Boilermakers",
-        "score": "0"
-      },
-      "away": {
-        "id": "30",
-        "abbr": "USC",
-        "name": "USC Trojans",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401918098",
-      "name": "Duke Blue Devils at Georgia Tech Yellow Jackets",
-      "shortName": "DUKE @ GT",
-      "date": "2026-12-31T00:30Z",
-      "state": "pre",
-      "status": "12/30 - 7:30 PM EST",
-      "completed": false,
-      "home": {
-        "id": "59",
-        "abbr": "GT",
-        "name": "Georgia Tech Yellow Jackets",
-        "score": "0"
-      },
-      "away": {
-        "id": "150",
-        "abbr": "DUKE",
-        "name": "Duke Blue Devils",
+        "id": "41",
+        "abbr": "CONN",
+        "name": "UConn Huskies",
         "score": "0"
       }
     }

@@ -1,27 +1,27 @@
 {
   "sport": "basketball",
   "league": "mens-college-basketball",
-  "date": "20261231",
+  "date": "20270101",
   "count": 1,
   "games": [
     {
-      "id": "401920583",
-      "name": "UConn Huskies at Butler Bulldogs",
-      "shortName": "CONN @ BTLR",
-      "date": "2027-01-01T00:00Z",
+      "id": "401929294",
+      "name": "Westminster (UT) Griffins at Utah State Aggies",
+      "shortName": "WUUT @ USU",
+      "date": "2027-01-01T21:00Z",
       "state": "pre",
-      "status": "12/31 - 7:00 PM EST",
+      "status": "1/1 - 4:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2086",
-        "abbr": "BTLR",
-        "name": "Butler Bulldogs",
+        "id": "328",
+        "abbr": "USU",
+        "name": "Utah State Aggies",
         "score": "0"
       },
       "away": {
-        "id": "41",
-        "abbr": "CONN",
-        "name": "UConn Huskies",
+        "id": "224",
+        "abbr": "WUUT",
+        "name": "Westminster (UT) Griffins",
         "score": "0"
       }
     }
